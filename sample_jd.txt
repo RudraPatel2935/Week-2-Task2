@@ -1,0 +1,16 @@
+We are hiring an AI/ML Software Engineer with strong skills in 
+Python, 
+Machine Learning, 
+Deep Learning, 
+NLP, 
+RAG systems, 
+LangChain, 
+Scikit-learn, 
+TensorFlow, 
+React,
+MongoDB,
+SQL,
+Excel,
+Data entry,
+and SQL (PostgreSQL/SQLite). 
+Experience with Streamlit, Git, and building multi-agent or document query pipelines is preferred.
